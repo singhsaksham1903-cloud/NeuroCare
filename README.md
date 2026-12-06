@@ -693,6 +693,46 @@ The cognitive games dashboard provides access to the available cognitive activit
   <img src="public/Screenshots/caregiver_dashboard.jpeg" alt="Cognicare NER Caregiver Dashboard" width="900">
 </p>
 
+### 📊 analysis Report
+<p align="center">
+<img src="public/Screenshots/analysis-report.png" alt="Analysis-feature" width="900">
+</p>
+
+### 💁‍♂️caregiver-dashboard
+<p align="center">
+<img src="public/Screenshots/caregiver-dashboard.png" alt="caregiver-dashboard" width="900">
+</p>
+
+### 📈📉graph
+<p align="center">
+<img src="public/Screenshots/graph.png" alt="graphical-analysis" width="900">
+</p>
+
+### 💉🏥medication
+<p align="center">
+<img src="public/Screenshots/graph.png" alt="graph" width="900">
+</p>
+
+### 📝memory-vault
+<p align="center">
+<img src="public/Screenshots/memory-vault.png" alt ="memory" width="900">
+</p>
+
+### ✅📊performance-dashboard
+<p align="center">
+<img src="public/Screenshots/performance-dashboard.png" alt="performance-dashboard" width="900">
+</p>
+
+### 🚨reminder-caregiver
+<p align="center">
+<img src="public/Screenshots/reminders-caregiver.png" alt="reminder-vault" width="900">
+</p>
+
+### 🪪vault
+<p align="center">
+<img src="public/Screenshots/vaults.png" alt="vault" width="900">
+</p>
+
 The caregiver dashboard provides access to caregiver-oriented functionality.
 
 ---
