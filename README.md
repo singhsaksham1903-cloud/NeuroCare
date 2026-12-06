@@ -802,12 +802,12 @@ The prototype should not be considered a production-ready medical system without
 The project presentation is available in the repository root, assuming the file has been committed using this exact filename.
 
 <p align="center">
-  <a href="Cognicare NER — SRIJAN 2K26 Detailed_Final.pptx">
+  <a href="[Cognicare NER — SRIJAN 2K26 Detailed_Final.pptx](https://github.com/user-attachments/files/35938596/Cognicare.NER.SRIJAN.2K26.Detailed_Final.pptx)">
     <strong>📥 View the NeuroCare Project Presentation</strong>
   </a>
 </p>
 
-**Presentation file:** `Cognicare NER — SRIJAN 2K26 Detailed_Final.pptx`
+**Presentation file:** <a href="[Cognicare NER — SRIJAN 2K26 Detailed_Final.pptx](https://github.com/user-attachments/files/35938596/Cognicare.NER.SRIJAN.2K26.Detailed_Final.pptx)">
 
 If the filename changes, update the link above to match it exactly.
 
