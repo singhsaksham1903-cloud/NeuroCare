@@ -21,7 +21,7 @@
 ## 🎥 Project Demo
 
 <p align="center">
-  <a href="Cognicare_NER_demo_video.mp4">
+  <a href="https://github.com/user-attachments/assets/4e6fd315-51d6-4064-98e4-8e990ef0fae4">
     <strong>▶️ Watch the Cognicare NER Demo Video</strong>
   </a>
 </p>
