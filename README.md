@@ -804,9 +804,14 @@ Explore the complete Cognicare NER presentation prepared for SRIJAN 2K26.
 
 The presentation covers the problem statement, proposed solution, technical architecture, feasibility, innovation, and expected impact.
 
+🎥 **[View Online Presentation (Google Slides)](https://docs.google.com/presentation/d/1xyvKRqbEq7p2fJ523Y4E1oK2dpU7sQf-/edit?usp=sharing&ouid=107276045058962619174&rtpof=true&sd=true)**
+
 📄 **[View Project Presentation (PDF)](./Cognicare_NER_Project_Presentation.pdf)**
 
 📥 **[Download Editable PowerPoint (PPTX)](./Cognicare_NER_Project_Presentation.pptx)**
+
+
+
 
 
 If the filename changes, update the link above to match it exactly.
