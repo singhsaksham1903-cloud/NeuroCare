@@ -693,45 +693,48 @@ The cognitive games dashboard provides access to the available cognitive activit
   <img src="public/Screenshots/caregiver_dashboard.jpeg" alt="Cognicare NER Caregiver Dashboard" width="900">
 </p>
 
-### 📊 analysis Report
+## 📸 Project Screenshots
+
+### 📊 Analysis Report
 <p align="center">
-<img src="public/Screenshots/analysis-report.png" alt="Analysis-feature" width="900">
+  <img src="./public/Screenshots/analysis-report.png" alt="Analysis Report" width="900">
 </p>
 
-### 💁‍♂️caregiver-dashboard
+### 💁‍♂️ Caregiver Dashboard
 <p align="center">
-<img src="public/Screenshots/caregiver-dashboard.png" alt="caregiver-dashboard" width="900">
+  <img src="./public/Screenshots/caregiver-dashboard.png" alt="Caregiver Dashboard" width="900">
 </p>
 
-### 📈📉graph
+### 📈 Graphical Analysis
 <p align="center">
-<img src="public/Screenshots/graph.png" alt="graphical-analysis" width="900">
+  <img src="./public/Screenshots/graph.png" alt="Graphical Analysis" width="900">
 </p>
 
-### 💉🏥medication
+### 💊 Medication Management
 <p align="center">
-<img src="public/Screenshots/graph.png" alt="graph" width="900">
+  <img src="./public/Screenshots/medication.png" alt="Medication Management" width="900">
 </p>
 
-### 📝memory-vault
+### 📝 Memory Vault
 <p align="center">
-<img src="public/Screenshots/memory-vault.png" alt ="memory" width="900">
+  <img src="./public/Screenshots/memory-vault.png" alt="Memory Vault" width="900">
 </p>
 
-### ✅📊performance-dashboard
+### ✅ Performance Dashboard
 <p align="center">
-<img src="public/Screenshots/performance-dashboard.png" alt="performance-dashboard" width="900">
+  <img src="./public/Screenshots/performance-dashboard.png" alt="Performance Dashboard" width="900">
 </p>
 
-### 🚨reminder-caregiver
+### 🚨 Caregiver Reminders
 <p align="center">
-<img src="public/Screenshots/reminders-caregiver.png" alt="reminder-vault" width="900">
+  <img src="./public/Screenshots/reminders-caregiver.png" alt="Caregiver Reminders" width="900">
 </p>
 
-### 🪪vault
+### 🪪 Personal Vault
 <p align="center">
-<img src="public/Screenshots/vaults.png" alt="vault" width="900">
+  <img src="./public/Screenshots/vaults.png" alt="Personal Vault" width="900">
 </p>
+
 
 The caregiver dashboard provides access to caregiver-oriented functionality.
 
