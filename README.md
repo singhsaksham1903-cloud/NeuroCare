@@ -797,17 +797,17 @@ The prototype should not be considered a production-ready medical system without
 
 ---
 
-## 📊 Presentation
 
-The project presentation is available in the repository root, assuming the file has been committed using this exact filename.
+## 📊 Project Presentation
 
-<p align="center">
-  <a href="[Cognicare NER — SRIJAN 2K26 Detailed_Final.pptx](https://github.com/user-attachments/files/35938596/Cognicare.NER.SRIJAN.2K26.Detailed_Final.pptx)">
-    <strong>📥 View the NeuroCare Project Presentation</strong>
-  </a>
-</p>
+Explore the complete Cognicare NER presentation prepared for SRIJAN 2K26.
 
-**Presentation file:** `Cognicare NER — SRIJAN 2K26 Detailed_Final.pptx`
+The presentation covers the problem statement, proposed solution, technical architecture, feasibility, innovation, and expected impact.
+
+📄 **[View Project Presentation (PDF)](./Cognicare_NER_Project_Presentation.pdf)**
+
+📥 **[Download Editable PowerPoint (PPTX)](./Cognicare_NER_Project_Presentation.pptx)**
+
 
 If the filename changes, update the link above to match it exactly.
 
